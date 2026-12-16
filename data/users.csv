@@ -1,0 +1,51 @@
+user_id,name,role,block,room_id,trade,phone_masked
+U001,Aarav Sharma,student,A-Block,RM001,,+91-9800000001
+U002,Karthik Reddy,student,A-Block,RM002,,+91-9800000002
+U003,Rohan Verma,student,A-Block,RM003,,+91-9800000003
+U004,Sai Teja,student,A-Block,RM004,,+91-9800000004
+U005,Ananya Nair,student,A-Block,RM005,,+91-9800000005
+U006,Divya Krishnan,student,A-Block,RM006,,+91-9800000006
+U007,Pranav Kulkarni,student,A-Block,RM007,,+91-9800000007
+U008,Meghana Rao,student,A-Block,RM008,,+91-9800000008
+U009,Nikhil Joshi,student,A-Block,RM009,,+91-9800000009
+U010,Sneha Iyer,student,A-Block,RM010,,+91-9800000010
+U011,Harsha Vardhan,student,A-Block,RM011,,+91-9800000011
+U012,Pooja Menon,student,A-Block,RM012,,+91-9800000012
+U013,Siddharth Gupta,student,A-Block,RM013,,+91-9800000013
+U014,Kavya Deshmukh,student,A-Block,RM014,,+91-9800000014
+U015,Vikramaditya Rao,student,A-Block,RM015,,+91-9800000015
+U016,Tanvi Chatterjee,student,B-Block,RM016,,+91-9800000016
+U017,Aditya Narayan,student,B-Block,RM017,,+91-9800000017
+U018,Shruti Hegde,student,B-Block,RM018,,+91-9800000018
+U019,Manish Tiwari,student,B-Block,RM019,,+91-9800000019
+U020,Riya Kapoor,student,B-Block,RM020,,+91-9800000020
+U021,Deepak Choudhary,student,B-Block,RM021,,+91-9800000021
+U022,Lakshmi Prasad,student,B-Block,RM022,,+91-9800000022
+U023,Arjun Malhotra,student,B-Block,RM023,,+91-9800000023
+U024,Neha Bansal,student,B-Block,RM024,,+91-9800000024
+U025,Varun Sundaram,student,B-Block,RM025,,+91-9800000025
+U026,Ishita Sen,student,B-Block,RM026,,+91-9800000026
+U027,Gaurav Mishra,student,B-Block,RM027,,+91-9800000027
+U028,Swathi Nambiar,student,B-Block,RM028,,+91-9800000028
+U029,Abhishek Pandey,student,B-Block,RM029,,+91-9800000029
+U030,Keerthi Raj,student,B-Block,RM030,,+91-9800000030
+U031,Tarun Agarwal,student,C-Block,RM031,,+91-9800000031
+U032,Bhavana Shetty,student,C-Block,RM032,,+91-9800000032
+U033,Surya Prakash,student,C-Block,RM033,,+91-9800000033
+U034,Nandini Bose,student,C-Block,RM034,,+91-9800000034
+U035,Kiran Kumar,student,C-Block,RM035,,+91-9800000035
+U036,Ramesh Babu,staff,All,,Electrical,+91-9700000036
+U037,Suresh Yadav,staff,All,,Electrical,+91-9700000037
+U038,Mohan Das,staff,All,,Plumbing,+91-9700000038
+U039,Venkatesh G,staff,All,,Plumbing,+91-9700000039
+U040,Prakash M,staff,All,,Carpentry,+91-9700000040
+U041,Rajeshwar Rao,staff,All,,Carpentry,+91-9700000041
+U042,Naveen K,staff,All,,Network,+91-9700000042
+U043,Mahesh P,staff,All,,Housekeeping,+91-9700000043
+U044,Dr. Srinivas Rao,warden,A-Block,,,+91-9600000044
+U045,Prof. Kavitha M,warden,B-Block,,,+91-9600000045
+U046,Dr. Anand Kumar,warden,C-Block,,,+91-9600000046
+U047,Prof. Rekha V,warden,D-Block,,,+91-9600000047
+U048,S. Balaji,admin,All,,,+91-9500000048
+U049,P. Gayathri,admin,All,,,+91-9500000049
+U050,V. Sasidhar,admin,All,,,+91-9500000050

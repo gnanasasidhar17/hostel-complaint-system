@@ -1,0 +1,181 @@
+complaint_id,student_id,room_id,category,priority,summary,created_at,sla_deadline,assigned_staff_id,status,resolved_at,escalated
+CMP0001,U006,RM006,Electrical,Low,Ceiling fan regulator sparking,2026-12-07 10:00,2026-12-09 10:00,U037,Closed,2026-12-08 00:00,false
+CMP0002,U018,RM018,Plumbing,High,Hot water pipeline dripping,2026-11-20 22:30,2026-11-21 10:30,U038,Resolved,2026-11-21 07:30,false
+CMP0003,U008,RM008,Plumbing,Medium,Bathroom drain clogged,2026-11-01 17:15,2026-11-02 17:15,U039,Closed,2026-11-02 04:15,false
+CMP0004,U024,RM024,Network,High,Floor switch unreachable after power cut,2026-11-19 11:30,2026-11-19 23:30,U042,Resolved,2026-11-19 16:30,false
+CMP0005,U018,RM018,Network,Medium,Wi-Fi access point dropping packets,2026-12-15 22:00,2026-12-16 22:00,,Open,,false
+CMP0006,U032,RM032,Network,High,Floor switch unreachable after power cut,2026-12-16 16:00,2026-12-17 04:00,U042,In Progress,,false
+CMP0007,U018,RM018,Housekeeping,Medium,Washroom floor cleaning overdue,2026-11-20 11:45,2026-11-21 11:45,U043,Closed,2026-11-20 21:45,false
+CMP0008,U035,RM035,Network,Medium,LAN port in room has no link,2026-11-02 12:30,2026-11-03 12:30,U042,Closed,2026-11-03 00:30,false
+CMP0009,U033,RM033,Electrical,Low,Tube light flickering in study area,2026-11-19 16:30,2026-11-21 16:30,U036,Closed,2026-11-21 05:30,false
+CMP0010,U006,RM006,Electrical,Emergency,Power socket near desk not working,2026-11-18 22:45,2026-11-19 02:45,U037,Escalated,,true
+CMP0011,U017,RM017,Carpentry,High,Study chair leg wobbling,2026-12-16 09:00,2026-12-17 09:00,,Open,,false
+CMP0012,U016,RM016,Housekeeping,Medium,Corridor bin overflow on floor,2026-11-28 14:00,2026-11-29 14:00,U043,Escalated,,true
+CMP0013,U033,RM033,Network,Medium,Wi-Fi access point dropping packets,2026-12-13 11:45,2026-12-14 11:45,U042,Resolved,2026-12-14 17:45,true
+CMP0014,U002,RM002,Housekeeping,Low,Water cooler tray needs cleaning,2026-11-27 20:00,2026-11-29 20:00,U043,Closed,2026-11-29 12:00,false
+CMP0015,U013,RM013,Plumbing,Emergency,Flush tank valve stuck,2026-11-29 18:30,2026-11-29 22:30,U039,Resolved,2026-11-30 01:30,true
+CMP0016,U005,RM005,Carpentry,Medium,Cupboard hinge broken,2026-12-03 17:15,2026-12-05 17:15,U040,Closed,2026-12-04 14:15,false
+CMP0017,U007,RM007,Network,Medium,Wi-Fi access point dropping packets,2026-11-02 13:45,2026-11-03 13:45,U042,Closed,2026-11-03 03:45,false
+CMP0018,U010,RM010,Housekeeping,Medium,Corridor bin overflow on floor,2026-11-16 20:45,2026-11-17 20:45,U043,Closed,2026-11-17 15:45,false
+CMP0019,U027,RM027,Electrical,Medium,Corridor MCB tripping repeatedly,2026-11-22 17:00,2026-11-23 17:00,U036,Closed,2026-11-23 10:00,false
+CMP0020,U004,RM004,Network,Medium,LAN port in room has no link,2026-12-16 19:00,2026-12-17 19:00,U042,Assigned,,false
+CMP0021,U022,RM022,Plumbing,High,Bathroom drain clogged,2026-11-17 12:15,2026-11-18 00:15,U039,Resolved,2026-11-18 13:15,true
+CMP0022,U011,RM011,Plumbing,Low,Bathroom drain clogged,2026-12-10 21:15,2026-12-12 21:15,U039,Escalated,,true
+CMP0023,U033,RM033,Network,High,LAN port in room has no link,2026-12-13 08:45,2026-12-13 20:45,U042,Resolved,2026-12-14 09:45,true
+CMP0024,U019,RM019,Carpentry,Medium,Window mesh frame damaged,2026-11-20 08:15,2026-11-22 08:15,U041,Resolved,2026-11-21 13:15,false
+CMP0025,U035,RM035,Carpentry,Low,Cupboard hinge broken,2026-11-02 17:45,2026-11-05 17:45,U041,Closed,2026-11-04 20:45,false
+CMP0026,U015,RM015,Plumbing,High,Hot water pipeline dripping,2026-12-15 09:00,2026-12-15 21:00,U039,Closed,2026-12-15 15:00,false
+CMP0027,U028,RM028,Plumbing,High,Washroom tap leaking continuously,2026-12-16 12:00,2026-12-17 00:00,U038,In Progress,,false
+CMP0028,U023,RM023,Electrical,Emergency,Power socket near desk not working,2026-11-21 10:00,2026-11-21 14:00,U037,Escalated,,true
+CMP0029,U028,RM028,Network,High,LAN port in room has no link,2026-12-16 17:00,2026-12-17 05:00,U042,Assigned,,false
+CMP0030,U027,RM027,Plumbing,Medium,Hot water pipeline dripping,2026-11-12 16:30,2026-11-13 16:30,U038,Resolved,2026-11-14 10:30,true
+CMP0031,U027,RM027,Electrical,Low,Tube light flickering in study area,2026-11-21 08:30,2026-11-23 08:30,U037,Resolved,2026-11-22 20:30,false
+CMP0032,U004,RM004,Carpentry,High,Window mesh frame damaged,2026-11-28 21:45,2026-11-29 21:45,U040,Resolved,2026-11-30 14:45,true
+CMP0033,U032,RM032,Plumbing,High,Hot water pipeline dripping,2026-12-16 14:00,2026-12-17 02:00,U039,Assigned,,false
+CMP0034,U019,RM019,Plumbing,Low,Hot water pipeline dripping,2026-12-14 13:30,2026-12-16 13:30,U038,Closed,2026-12-15 10:30,false
+CMP0035,U024,RM024,Electrical,Emergency,Tube light flickering in study area,2026-12-12 20:30,2026-12-13 00:30,U037,Closed,2026-12-12 22:30,false
+CMP0036,U017,RM017,Network,High,Floor switch unreachable after power cut,2026-12-10 19:15,2026-12-11 07:15,U042,Resolved,2026-12-11 00:15,false
+CMP0037,U022,RM022,Plumbing,High,Flush tank valve stuck,2026-12-07 22:30,2026-12-08 10:30,U038,Resolved,2026-12-08 18:30,true
+CMP0038,U008,RM008,Carpentry,Medium,Window mesh frame damaged,2026-12-15 07:00,2026-12-17 07:00,,Open,,false
+CMP0039,U012,RM012,Electrical,Medium,Tube light flickering in study area,2026-12-12 17:15,2026-12-13 17:15,U037,Resolved,2026-12-12 23:15,false
+CMP0040,U018,RM018,Carpentry,High,Room door latch loose,2026-12-13 21:00,2026-12-14 21:00,U041,Closed,2026-12-14 08:00,false
+CMP0041,U006,RM006,Electrical,Emergency,Power socket near desk not working,2026-12-05 13:30,2026-12-05 17:30,U036,Resolved,2026-12-06 07:30,true
+CMP0042,U025,RM025,Housekeeping,Low,Corridor bin overflow on floor,2026-11-22 10:00,2026-11-24 10:00,U043,Escalated,,true
+CMP0043,U008,RM008,Housekeeping,Low,Corridor bin overflow on floor,2026-11-12 08:00,2026-11-14 08:00,U043,Closed,2026-11-13 11:00,false
+CMP0044,U019,RM019,Network,Medium,LAN port in room has no link,2026-11-04 21:45,2026-11-05 21:45,U042,Resolved,2026-11-06 00:45,true
+CMP0045,U026,RM026,Housekeeping,Low,Corridor bin overflow on floor,2026-11-13 17:45,2026-11-15 17:45,U043,Resolved,2026-11-16 09:45,true
+CMP0046,U033,RM033,Plumbing,Medium,Hot water pipeline dripping,2026-12-16 05:00,2026-12-17 05:00,,Open,,false
+CMP0047,U005,RM005,Plumbing,Emergency,Flush tank valve stuck,2026-11-03 20:00,2026-11-04 00:00,U039,Closed,2026-11-03 22:00,false
+CMP0048,U021,RM021,Carpentry,Low,Room door latch loose,2026-12-12 16:30,2026-12-15 16:30,U041,Closed,2026-12-13 14:30,false
+CMP0049,U034,RM034,Network,High,Wi-Fi access point dropping packets,2026-11-22 20:00,2026-11-23 08:00,U042,Resolved,2026-11-23 20:00,true
+CMP0050,U020,RM020,Carpentry,High,Study chair leg wobbling,2026-11-10 14:30,2026-11-11 14:30,U041,Resolved,2026-11-11 21:30,true
+CMP0051,U016,RM016,Carpentry,High,Cupboard hinge broken,2026-11-09 12:45,2026-11-10 12:45,U041,Resolved,2026-11-09 19:45,false
+CMP0052,U021,RM021,Electrical,Medium,Corridor MCB tripping repeatedly,2026-11-06 14:30,2026-11-07 14:30,U036,Closed,2026-11-07 07:30,false
+CMP0053,U024,RM024,Plumbing,Low,Washroom tap leaking continuously,2026-12-12 21:30,2026-12-14 21:30,U039,Closed,2026-12-13 10:30,false
+CMP0054,U006,RM006,Carpentry,Medium,Room door latch loose,2026-11-10 14:45,2026-11-12 14:45,U040,Closed,2026-11-12 01:45,false
+CMP0055,U032,RM032,Carpentry,Medium,Cupboard hinge broken,2026-12-09 08:00,2026-12-11 08:00,U040,Resolved,2026-12-10 19:00,false
+CMP0056,U013,RM013,Plumbing,Medium,Hot water pipeline dripping,2026-12-09 19:30,2026-12-10 19:30,U038,Closed,2026-12-10 15:30,false
+CMP0057,U016,RM016,Electrical,Low,Corridor MCB tripping repeatedly,2026-11-21 09:30,2026-11-23 09:30,U036,Resolved,2026-11-22 19:30,false
+CMP0058,U026,RM026,Plumbing,High,Bathroom drain clogged,2026-11-27 18:15,2026-11-28 06:15,U038,Resolved,2026-11-27 22:15,false
+CMP0059,U028,RM028,Housekeeping,Medium,Washroom floor cleaning overdue,2026-12-12 18:15,2026-12-13 18:15,U043,Closed,2026-12-13 01:15,false
+CMP0060,U026,RM026,Plumbing,Emergency,Flush tank valve stuck,2026-12-14 13:15,2026-12-14 17:15,U039,Resolved,2026-12-14 14:15,false
+CMP0061,U005,RM005,Carpentry,High,Cupboard hinge broken,2026-12-04 18:00,2026-12-05 18:00,U040,Resolved,2026-12-05 09:00,false
+CMP0062,U020,RM020,Plumbing,Low,Bathroom drain clogged,2026-11-18 21:45,2026-11-20 21:45,U038,Closed,2026-11-19 10:45,false
+CMP0063,U015,RM015,Plumbing,Emergency,Flush tank valve stuck,2026-11-23 10:30,2026-11-23 14:30,U039,Escalated,,true
+CMP0064,U008,RM008,Network,Medium,LAN port in room has no link,2026-11-12 12:30,2026-11-13 12:30,U042,Closed,2026-11-13 08:30,false
+CMP0065,U030,RM030,Plumbing,Emergency,Washroom tap leaking continuously,2026-11-05 19:00,2026-11-05 23:00,U039,Escalated,,true
+CMP0066,U026,RM026,Carpentry,Medium,Room door latch loose,2026-11-29 15:45,2026-12-01 15:45,U040,Resolved,2026-12-01 18:45,true
+CMP0067,U011,RM011,Electrical,Low,Tube light flickering in study area,2026-12-15 18:00,2026-12-17 18:00,U037,Assigned,,false
+CMP0068,U005,RM005,Plumbing,Low,Hot water pipeline dripping,2026-11-04 12:15,2026-11-06 12:15,U038,Closed,2026-11-05 07:15,false
+CMP0069,U019,RM019,Electrical,High,Tube light flickering in study area,2026-12-11 22:45,2026-12-12 10:45,U036,Escalated,,true
+CMP0070,U017,RM017,Plumbing,Emergency,Bathroom drain clogged,2026-12-01 12:45,2026-12-01 16:45,U039,Closed,2026-12-01 14:45,false
+CMP0071,U018,RM018,Carpentry,Low,Study chair leg wobbling,2026-12-15 18:00,2026-12-18 18:00,U041,In Progress,,false
+CMP0072,U001,RM001,Network,High,LAN port in room has no link,2026-11-07 19:45,2026-11-08 07:45,U042,Resolved,2026-11-08 04:45,false
+CMP0073,U004,RM004,Electrical,High,Tube light flickering in study area,2026-12-13 13:15,2026-12-14 01:15,U036,Resolved,2026-12-13 22:15,false
+CMP0074,U028,RM028,Housekeeping,Medium,Water cooler tray needs cleaning,2026-11-05 19:45,2026-11-06 19:45,U043,Closed,2026-11-06 07:45,false
+CMP0075,U031,RM031,Plumbing,High,Flush tank valve stuck,2026-11-19 21:15,2026-11-20 09:15,U038,Escalated,,true
+CMP0076,U024,RM024,Electrical,Medium,Tube light flickering in study area,2026-12-16 08:00,2026-12-17 08:00,,Open,,false
+CMP0077,U005,RM005,Electrical,Low,Tube light flickering in study area,2026-11-16 11:00,2026-11-18 11:00,U036,Escalated,,true
+CMP0078,U008,RM008,Network,High,Floor switch unreachable after power cut,2026-12-06 16:15,2026-12-07 04:15,U042,Closed,2026-12-07 02:15,false
+CMP0079,U020,RM020,Plumbing,Emergency,Flush tank valve stuck,2026-11-08 15:00,2026-11-08 19:00,U039,Escalated,,true
+CMP0080,U010,RM010,Network,High,Floor switch unreachable after power cut,2026-11-13 11:30,2026-11-13 23:30,U042,Escalated,,true
+CMP0081,U022,RM022,Carpentry,Medium,Study chair leg wobbling,2026-11-19 19:45,2026-11-21 19:45,U040,Escalated,,true
+CMP0082,U015,RM015,Carpentry,Low,Window mesh frame damaged,2026-12-14 01:00,2026-12-17 01:00,,Open,,false
+CMP0083,U019,RM019,Housekeeping,Medium,Washroom floor cleaning overdue,2026-11-05 12:45,2026-11-06 12:45,U043,Escalated,,true
+CMP0084,U030,RM030,Network,Low,LAN port in room has no link,2026-11-30 19:30,2026-12-02 19:30,U042,Resolved,2026-12-03 04:30,true
+CMP0085,U015,RM015,Network,High,LAN port in room has no link,2026-12-01 12:30,2026-12-02 00:30,U042,Closed,2026-12-01 18:30,false
+CMP0086,U006,RM006,Housekeeping,Medium,Water cooler tray needs cleaning,2026-11-21 13:15,2026-11-22 13:15,U043,Escalated,,true
+CMP0087,U018,RM018,Carpentry,Medium,Window mesh frame damaged,2026-12-12 19:45,2026-12-14 19:45,U041,Closed,2026-12-14 03:45,false
+CMP0088,U026,RM026,Plumbing,Low,Washroom tap leaking continuously,2026-11-29 15:00,2026-12-01 15:00,U038,Closed,2026-12-01 07:00,false
+CMP0089,U035,RM035,Electrical,Emergency,Corridor MCB tripping repeatedly,2026-12-13 22:15,2026-12-14 02:15,U036,Closed,2026-12-14 00:15,false
+CMP0090,U021,RM021,Plumbing,Emergency,Bathroom drain clogged,2026-11-18 15:30,2026-11-18 19:30,U039,Closed,2026-11-18 17:30,false
+CMP0091,U029,RM029,Network,High,LAN port in room has no link,2026-12-02 16:15,2026-12-03 04:15,U042,Escalated,,true
+CMP0092,U027,RM027,Electrical,Medium,Ceiling fan regulator sparking,2026-12-05 15:45,2026-12-06 15:45,U036,Resolved,2026-12-07 09:45,true
+CMP0093,U030,RM030,Electrical,Emergency,Ceiling fan regulator sparking,2026-11-06 08:30,2026-11-06 12:30,U036,Closed,2026-11-06 10:30,false
+CMP0094,U008,RM008,Electrical,Medium,Tube light flickering in study area,2026-11-02 13:30,2026-11-03 13:30,U037,Resolved,2026-11-03 23:30,true
+CMP0095,U027,RM027,Carpentry,Medium,Cupboard hinge broken,2026-12-15 00:00,2026-12-17 00:00,U041,In Progress,,false
+CMP0096,U029,RM029,Carpentry,High,Room door latch loose,2026-11-03 18:00,2026-11-04 18:00,U041,Closed,2026-11-04 15:00,false
+CMP0097,U017,RM017,Electrical,Medium,Corridor MCB tripping repeatedly,2026-12-07 19:15,2026-12-08 19:15,U037,Resolved,2026-12-08 16:15,false
+CMP0098,U011,RM011,Plumbing,Emergency,Bathroom drain clogged,2026-11-18 10:45,2026-11-18 14:45,U038,Resolved,2026-11-18 17:45,true
+CMP0099,U008,RM008,Housekeeping,Medium,Corridor bin overflow on floor,2026-11-24 09:30,2026-11-25 09:30,U043,Escalated,,true
+CMP0100,U007,RM007,Electrical,Emergency,Corridor MCB tripping repeatedly,2026-11-13 18:00,2026-11-13 22:00,U037,Escalated,,true
+CMP0101,U032,RM032,Plumbing,Low,Flush tank valve stuck,2026-11-08 13:30,2026-11-10 13:30,U039,Closed,2026-11-10 01:30,false
+CMP0102,U031,RM031,Electrical,High,Power socket near desk not working,2026-11-28 18:15,2026-11-29 06:15,U037,Closed,2026-11-29 03:15,false
+CMP0103,U031,RM031,Carpentry,High,Room door latch loose,2026-11-18 08:00,2026-11-19 08:00,U041,Closed,2026-11-19 01:00,false
+CMP0104,U029,RM029,Housekeeping,Low,Corridor bin overflow on floor,2026-11-25 10:00,2026-11-27 10:00,U043,Escalated,,true
+CMP0105,U020,RM020,Housekeeping,Low,Water cooler tray needs cleaning,2026-12-04 20:00,2026-12-06 20:00,U043,Closed,2026-12-05 08:00,false
+CMP0106,U020,RM020,Electrical,High,Corridor MCB tripping repeatedly,2026-11-22 17:30,2026-11-23 05:30,U037,Resolved,2026-11-23 17:30,true
+CMP0107,U024,RM024,Carpentry,High,Study chair leg wobbling,2026-12-11 14:00,2026-12-12 14:00,U041,Closed,2026-12-11 22:00,false
+CMP0108,U007,RM007,Plumbing,Medium,Hot water pipeline dripping,2026-12-16 12:00,2026-12-17 12:00,U038,Assigned,,false
+CMP0109,U003,RM003,Housekeeping,Low,Corridor bin overflow on floor,2026-12-16 16:00,2026-12-18 16:00,,Open,,false
+CMP0110,U017,RM017,Carpentry,High,Room door latch loose,2026-12-04 15:45,2026-12-05 15:45,U040,Closed,2026-12-05 08:45,false
+CMP0111,U011,RM011,Electrical,Low,Corridor MCB tripping repeatedly,2026-12-03 09:45,2026-12-05 09:45,U037,Resolved,2026-12-04 14:45,false
+CMP0112,U028,RM028,Carpentry,Low,Window mesh frame damaged,2026-12-06 16:00,2026-12-09 16:00,U041,Closed,2026-12-07 18:00,false
+CMP0113,U010,RM010,Plumbing,Low,Flush tank valve stuck,2026-11-28 15:45,2026-11-30 15:45,U038,Escalated,,true
+CMP0114,U003,RM003,Electrical,Emergency,Corridor MCB tripping repeatedly,2026-11-27 13:45,2026-11-27 17:45,U037,Resolved,2026-11-27 15:45,false
+CMP0115,U012,RM012,Plumbing,Low,Bathroom drain clogged,2026-11-12 21:00,2026-11-14 21:00,U038,Resolved,2026-11-15 08:00,true
+CMP0116,U007,RM007,Housekeeping,Low,Water cooler tray needs cleaning,2026-12-14 08:15,2026-12-16 08:15,U043,Resolved,2026-12-16 11:15,true
+CMP0117,U001,RM001,Plumbing,Emergency,Flush tank valve stuck,2026-11-23 11:30,2026-11-23 15:30,U039,Escalated,,true
+CMP0118,U008,RM008,Network,Medium,Floor switch unreachable after power cut,2026-12-09 14:30,2026-12-10 14:30,U042,Resolved,2026-12-10 16:30,true
+CMP0119,U013,RM013,Carpentry,Medium,Study chair leg wobbling,2026-11-30 14:15,2026-12-02 14:15,U040,Resolved,2026-12-02 16:15,true
+CMP0120,U013,RM013,Network,Low,Floor switch unreachable after power cut,2026-12-07 19:15,2026-12-09 19:15,U042,Closed,2026-12-08 08:15,false
+CMP0121,U032,RM032,Plumbing,Emergency,Washroom tap leaking continuously,2026-12-08 19:45,2026-12-08 23:45,U039,Resolved,2026-12-09 12:45,true
+CMP0122,U007,RM007,Electrical,High,Tube light flickering in study area,2026-12-16 19:00,2026-12-17 07:00,,Open,,false
+CMP0123,U005,RM005,Network,Low,Floor switch unreachable after power cut,2026-11-21 09:45,2026-11-23 09:45,U042,Escalated,,true
+CMP0124,U019,RM019,Network,Medium,LAN port in room has no link,2026-12-16 00:00,2026-12-17 00:00,U042,Assigned,,false
+CMP0125,U010,RM010,Electrical,High,Tube light flickering in study area,2026-11-20 09:00,2026-11-20 21:00,U036,Escalated,,true
+CMP0126,U001,RM001,Electrical,Emergency,Ceiling fan regulator sparking,2026-11-26 09:15,2026-11-26 13:15,U036,Closed,2026-11-26 11:15,false
+CMP0127,U003,RM003,Carpentry,Low,Cupboard hinge broken,2026-11-18 17:00,2026-11-21 17:00,U040,Closed,2026-11-20 13:00,false
+CMP0128,U006,RM006,Plumbing,Emergency,Flush tank valve stuck,2026-11-01 21:00,2026-11-02 01:00,U039,Escalated,,true
+CMP0129,U013,RM013,Electrical,Low,Power socket near desk not working,2026-12-14 13:15,2026-12-16 13:15,U036,Closed,2026-12-15 18:15,false
+CMP0130,U013,RM013,Network,Low,LAN port in room has no link,2026-12-05 12:00,2026-12-07 12:00,U042,Closed,2026-12-06 15:00,false
+CMP0131,U016,RM016,Housekeeping,Low,Washroom floor cleaning overdue,2026-12-11 10:00,2026-12-13 10:00,U043,Resolved,2026-12-12 20:00,false
+CMP0132,U032,RM032,Network,High,Floor switch unreachable after power cut,2026-11-06 09:30,2026-11-06 21:30,U042,Closed,2026-11-06 16:30,false
+CMP0133,U017,RM017,Network,High,Floor switch unreachable after power cut,2026-11-25 14:30,2026-11-26 02:30,U042,Closed,2026-11-25 20:30,false
+CMP0134,U002,RM002,Electrical,High,Tube light flickering in study area,2026-12-07 21:45,2026-12-08 09:45,U037,Resolved,2026-12-08 04:45,false
+CMP0135,U033,RM033,Plumbing,Low,Bathroom drain clogged,2026-11-05 18:00,2026-11-07 18:00,U039,Resolved,2026-11-07 08:00,false
+CMP0136,U010,RM010,Network,Low,Floor switch unreachable after power cut,2026-11-08 14:30,2026-11-10 14:30,U042,Resolved,2026-11-10 20:30,true
+CMP0137,U030,RM030,Carpentry,High,Room door latch loose,2026-12-16 09:00,2026-12-17 09:00,,Open,,false
+CMP0138,U008,RM008,Electrical,Low,Power socket near desk not working,2026-11-06 09:15,2026-11-08 09:15,U036,Closed,2026-11-06 22:15,false
+CMP0139,U033,RM033,Carpentry,High,Cupboard hinge broken,2026-11-30 12:30,2026-12-01 12:30,U040,Closed,2026-11-30 21:30,false
+CMP0140,U001,RM001,Carpentry,Medium,Room door latch loose,2026-12-10 18:15,2026-12-12 18:15,U041,Closed,2026-12-11 19:15,false
+CMP0141,U029,RM029,Electrical,Low,Ceiling fan regulator sparking,2026-11-13 20:00,2026-11-15 20:00,U037,Escalated,,true
+CMP0142,U021,RM021,Electrical,Emergency,Tube light flickering in study area,2026-11-30 12:15,2026-11-30 16:15,U037,Escalated,,true
+CMP0143,U029,RM029,Electrical,Low,Tube light flickering in study area,2026-11-25 11:45,2026-11-27 11:45,U036,Resolved,2026-11-26 17:45,false
+CMP0144,U004,RM004,Plumbing,Medium,Hot water pipeline dripping,2026-11-10 22:45,2026-11-11 22:45,U038,Closed,2026-11-11 16:45,false
+CMP0145,U023,RM023,Carpentry,High,Room door latch loose,2026-11-02 20:45,2026-11-03 20:45,U040,Resolved,2026-11-03 11:45,false
+CMP0146,U021,RM021,Electrical,Medium,Tube light flickering in study area,2026-11-07 12:30,2026-11-08 12:30,U037,Resolved,2026-11-09 06:30,true
+CMP0147,U033,RM033,Carpentry,Low,Cupboard hinge broken,2026-12-12 09:00,2026-12-15 09:00,U040,Resolved,2026-12-14 12:00,false
+CMP0148,U028,RM028,Network,Medium,Floor switch unreachable after power cut,2026-12-15 23:00,2026-12-16 23:00,U042,In Progress,,false
+CMP0149,U029,RM029,Network,Medium,LAN port in room has no link,2026-11-21 13:30,2026-11-22 13:30,U042,Closed,2026-11-21 22:30,false
+CMP0150,U030,RM030,Electrical,High,Ceiling fan regulator sparking,2026-12-08 22:15,2026-12-09 10:15,U037,Resolved,2026-12-09 15:15,true
+CMP0151,U004,RM004,Plumbing,Medium,Bathroom drain clogged,2026-11-07 20:15,2026-11-08 20:15,U038,Closed,2026-11-08 09:15,false
+CMP0152,U026,RM026,Plumbing,High,Washroom tap leaking continuously,2026-12-02 12:00,2026-12-03 00:00,U038,Closed,2026-12-02 21:00,false
+CMP0153,U002,RM002,Electrical,High,Ceiling fan regulator sparking,2026-11-17 14:45,2026-11-18 02:45,U037,Resolved,2026-11-18 18:45,true
+CMP0154,U032,RM032,Plumbing,Low,Flush tank valve stuck,2026-11-17 14:00,2026-11-19 14:00,U039,Escalated,,true
+CMP0155,U024,RM024,Plumbing,Low,Flush tank valve stuck,2026-11-07 13:00,2026-11-09 13:00,U038,Escalated,,true
+CMP0156,U033,RM033,Carpentry,Medium,Cupboard hinge broken,2026-11-22 22:45,2026-11-24 22:45,U040,Closed,2026-11-24 02:45,false
+CMP0157,U035,RM035,Network,Low,Wi-Fi access point dropping packets,2026-12-09 13:45,2026-12-11 13:45,U042,Resolved,2026-12-11 23:45,true
+CMP0158,U028,RM028,Network,Medium,Floor switch unreachable after power cut,2026-12-02 18:00,2026-12-03 18:00,U042,Closed,2026-12-03 00:00,false
+CMP0159,U035,RM035,Network,Low,Floor switch unreachable after power cut,2026-11-07 12:00,2026-11-09 12:00,U042,Resolved,2026-11-08 06:00,false
+CMP0160,U002,RM002,Network,High,LAN port in room has no link,2026-11-28 15:45,2026-11-29 03:45,U042,Closed,2026-11-28 23:45,false
+CMP0161,U034,RM034,Plumbing,Medium,Flush tank valve stuck,2026-12-13 22:15,2026-12-14 22:15,U038,Resolved,2026-12-14 16:15,false
+CMP0162,U019,RM019,Housekeeping,Low,Water cooler tray needs cleaning,2026-11-19 22:45,2026-11-21 22:45,U043,Closed,2026-11-21 14:45,false
+CMP0163,U029,RM029,Carpentry,Medium,Window mesh frame damaged,2026-12-02 15:00,2026-12-04 15:00,U040,Resolved,2026-12-03 12:00,false
+CMP0164,U025,RM025,Network,High,Wi-Fi access point dropping packets,2026-11-02 11:15,2026-11-02 23:15,U042,Resolved,2026-11-02 17:15,false
+CMP0165,U011,RM011,Electrical,Emergency,Tube light flickering in study area,2026-11-15 17:30,2026-11-15 21:30,U037,Closed,2026-11-15 18:30,false
+CMP0166,U006,RM006,Plumbing,High,Hot water pipeline dripping,2026-11-26 11:45,2026-11-26 23:45,U039,Closed,2026-11-26 19:45,false
+CMP0167,U022,RM022,Carpentry,Low,Cupboard hinge broken,2026-12-07 21:45,2026-12-10 21:45,U040,Resolved,2026-12-09 21:45,false
+CMP0168,U028,RM028,Plumbing,Low,Washroom tap leaking continuously,2026-11-16 20:45,2026-11-18 20:45,U039,Closed,2026-11-18 04:45,false
+CMP0169,U018,RM018,Electrical,Emergency,Corridor MCB tripping repeatedly,2026-12-07 20:30,2026-12-08 00:30,U037,Resolved,2026-12-07 23:30,false
+CMP0170,U015,RM015,Electrical,Low,Corridor MCB tripping repeatedly,2026-11-17 10:00,2026-11-19 10:00,U036,Closed,2026-11-18 02:00,false
+CMP0171,U032,RM032,Plumbing,High,Washroom tap leaking continuously,2026-11-11 18:45,2026-11-12 06:45,U038,Resolved,2026-11-12 03:45,false
+CMP0172,U015,RM015,Electrical,Medium,Tube light flickering in study area,2026-12-14 12:15,2026-12-15 12:15,U036,Closed,2026-12-15 00:15,false
+CMP0173,U004,RM004,Plumbing,Medium,Flush tank valve stuck,2026-12-11 11:30,2026-12-12 11:30,U038,Escalated,,true
+CMP0174,U025,RM025,Electrical,High,Corridor MCB tripping repeatedly,2026-12-02 22:30,2026-12-03 10:30,U037,Closed,2026-12-03 07:30,false
+CMP0175,U030,RM030,Carpentry,Medium,Room door latch loose,2026-12-15 11:15,2026-12-17 11:15,U040,Resolved,2026-12-16 19:30,false
+CMP0176,U026,RM026,Housekeeping,Medium,Washroom floor cleaning overdue,2026-11-27 10:45,2026-11-28 10:45,U043,Escalated,,true
+CMP0177,U029,RM029,Plumbing,Emergency,Hot water pipeline dripping,2026-11-19 08:00,2026-11-19 12:00,U038,Closed,2026-11-19 10:00,false
+CMP0178,U029,RM029,Housekeeping,Medium,Corridor bin overflow on floor,2026-11-24 12:00,2026-11-25 12:00,U043,Closed,2026-11-24 21:00,false
+CMP0179,U032,RM032,Electrical,Emergency,Tube light flickering in study area,2026-11-04 15:45,2026-11-04 19:45,U036,Closed,2026-11-04 16:45,false
+CMP0180,U004,RM004,Network,Medium,LAN port in room has no link,2026-12-16 10:00,2026-12-17 10:00,,Open,,false

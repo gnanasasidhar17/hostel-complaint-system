@@ -1,0 +1,17 @@
+rule_id,category,priority,ack_hours,resolve_hours,escalate_to
+SLA01,Electrical,Emergency,1,4,Chief Warden
+SLA02,Electrical,High,2,12,Warden
+SLA03,Electrical,Medium,4,24,Warden
+SLA04,Electrical,Low,8,48,Warden
+SLA05,Plumbing,Emergency,1,4,Chief Warden
+SLA06,Plumbing,High,2,12,Warden
+SLA07,Plumbing,Medium,4,24,Warden
+SLA08,Plumbing,Low,8,48,Warden
+SLA09,Carpentry,High,4,24,Warden
+SLA10,Carpentry,Medium,8,48,Warden
+SLA11,Carpentry,Low,12,72,Warden
+SLA12,Network,High,2,12,Warden
+SLA13,Network,Medium,4,24,Warden
+SLA14,Network,Low,8,48,Warden
+SLA15,Housekeeping,Medium,6,24,Warden
+SLA16,Housekeeping,Low,12,48,Warden

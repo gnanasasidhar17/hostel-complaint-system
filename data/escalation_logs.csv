@@ -1,0 +1,59 @@
+log_id,complaint_id,escalated_from,escalated_to,escalated_at,reason
+ESC0001,CMP0010,U037,Chief Warden,2026-11-19 02:50,Unresolved after 4h SLA deadline
+ESC0002,CMP0012,U043,U045,2026-11-29 14:05,Unresolved after 24h SLA deadline
+ESC0003,CMP0013,U042,U046,2026-12-14 11:50,Exceeded 24h SLA for Network (Medium)
+ESC0004,CMP0015,U039,Chief Warden,2026-11-29 22:35,Exceeded 4h SLA for Plumbing (Emergency)
+ESC0005,CMP0021,U039,U045,2026-11-18 00:20,Exceeded 12h SLA for Plumbing (High)
+ESC0006,CMP0022,U039,U044,2026-12-12 21:20,Unresolved after 48h SLA deadline
+ESC0007,CMP0023,U042,U046,2026-12-13 20:50,Exceeded 12h SLA for Network (High)
+ESC0008,CMP0028,U037,Chief Warden,2026-11-21 14:05,Unresolved after 4h SLA deadline
+ESC0009,CMP0030,U038,U045,2026-11-13 16:35,Exceeded 24h SLA for Plumbing (Medium)
+ESC0010,CMP0032,U040,U044,2026-11-29 21:50,Exceeded 24h SLA for Carpentry (High)
+ESC0011,CMP0037,U038,U045,2026-12-08 10:35,Exceeded 12h SLA for Plumbing (High)
+ESC0012,CMP0041,U036,Chief Warden,2026-12-05 17:35,Exceeded 4h SLA for Electrical (Emergency)
+ESC0013,CMP0042,U043,U045,2026-11-24 10:05,Unresolved after 48h SLA deadline
+ESC0014,CMP0044,U042,U045,2026-11-05 21:50,Exceeded 24h SLA for Network (Medium)
+ESC0015,CMP0045,U043,U045,2026-11-15 17:50,Exceeded 48h SLA for Housekeeping (Low)
+ESC0016,CMP0049,U042,U046,2026-11-23 08:05,Exceeded 12h SLA for Network (High)
+ESC0017,CMP0050,U041,U045,2026-11-11 14:35,Exceeded 24h SLA for Carpentry (High)
+ESC0018,CMP0063,U039,Chief Warden,2026-11-23 14:35,Unresolved after 4h SLA deadline
+ESC0019,CMP0065,U039,Chief Warden,2026-11-05 23:05,Unresolved after 4h SLA deadline
+ESC0020,CMP0066,U040,U045,2026-12-01 15:50,Exceeded 48h SLA for Carpentry (Medium)
+ESC0021,CMP0069,U036,U045,2026-12-12 10:50,Unresolved after 12h SLA deadline
+ESC0022,CMP0075,U038,U046,2026-11-20 09:20,Unresolved after 12h SLA deadline
+ESC0023,CMP0077,U036,U044,2026-11-18 11:05,Unresolved after 48h SLA deadline
+ESC0024,CMP0079,U039,Chief Warden,2026-11-08 19:05,Unresolved after 4h SLA deadline
+ESC0025,CMP0080,U042,U044,2026-11-13 23:35,Unresolved after 12h SLA deadline
+ESC0026,CMP0081,U040,U045,2026-11-21 19:50,Unresolved after 48h SLA deadline
+ESC0027,CMP0083,U043,U045,2026-11-06 12:50,Unresolved after 24h SLA deadline
+ESC0028,CMP0084,U042,U045,2026-12-02 19:35,Exceeded 48h SLA for Network (Low)
+ESC0029,CMP0086,U043,U044,2026-11-22 13:20,Unresolved after 24h SLA deadline
+ESC0030,CMP0091,U042,U045,2026-12-03 04:20,Unresolved after 12h SLA deadline
+ESC0031,CMP0092,U036,U045,2026-12-06 15:50,Exceeded 24h SLA for Electrical (Medium)
+ESC0032,CMP0094,U037,U044,2026-11-03 13:35,Exceeded 24h SLA for Electrical (Medium)
+ESC0033,CMP0098,U038,Chief Warden,2026-11-18 14:50,Exceeded 4h SLA for Plumbing (Emergency)
+ESC0034,CMP0099,U043,U044,2026-11-25 09:35,Unresolved after 24h SLA deadline
+ESC0035,CMP0100,U037,Chief Warden,2026-11-13 22:05,Unresolved after 4h SLA deadline
+ESC0036,CMP0104,U043,U045,2026-11-27 10:05,Unresolved after 48h SLA deadline
+ESC0037,CMP0106,U037,U045,2026-11-23 05:35,Exceeded 12h SLA for Electrical (High)
+ESC0038,CMP0113,U038,U044,2026-11-30 15:50,Unresolved after 48h SLA deadline
+ESC0039,CMP0115,U038,U044,2026-11-14 21:05,Exceeded 48h SLA for Plumbing (Low)
+ESC0040,CMP0116,U043,U044,2026-12-16 08:20,Exceeded 48h SLA for Housekeeping (Low)
+ESC0041,CMP0117,U039,Chief Warden,2026-11-23 15:35,Unresolved after 4h SLA deadline
+ESC0042,CMP0118,U042,U044,2026-12-10 14:35,Exceeded 24h SLA for Network (Medium)
+ESC0043,CMP0119,U040,U044,2026-12-02 14:20,Exceeded 48h SLA for Carpentry (Medium)
+ESC0044,CMP0121,U039,Chief Warden,2026-12-08 23:50,Exceeded 4h SLA for Plumbing (Emergency)
+ESC0045,CMP0123,U042,U044,2026-11-23 09:50,Unresolved after 48h SLA deadline
+ESC0046,CMP0125,U036,U044,2026-11-20 21:05,Unresolved after 12h SLA deadline
+ESC0047,CMP0128,U039,Chief Warden,2026-11-02 01:05,Unresolved after 4h SLA deadline
+ESC0048,CMP0136,U042,U044,2026-11-10 14:35,Exceeded 48h SLA for Network (Low)
+ESC0049,CMP0141,U037,U045,2026-11-15 20:05,Unresolved after 48h SLA deadline
+ESC0050,CMP0142,U037,Chief Warden,2026-11-30 16:20,Unresolved after 4h SLA deadline
+ESC0051,CMP0146,U037,U045,2026-11-08 12:35,Exceeded 24h SLA for Electrical (Medium)
+ESC0052,CMP0150,U037,U045,2026-12-09 10:20,Exceeded 12h SLA for Electrical (High)
+ESC0053,CMP0153,U037,U044,2026-11-18 02:50,Exceeded 12h SLA for Electrical (High)
+ESC0054,CMP0154,U039,U046,2026-11-19 14:05,Unresolved after 48h SLA deadline
+ESC0055,CMP0155,U038,U045,2026-11-09 13:05,Unresolved after 48h SLA deadline
+ESC0056,CMP0157,U042,U046,2026-12-11 13:50,Exceeded 48h SLA for Network (Low)
+ESC0057,CMP0173,U038,U044,2026-12-12 11:35,Unresolved after 24h SLA deadline
+ESC0058,CMP0176,U043,U045,2026-11-28 10:50,Unresolved after 24h SLA deadline
