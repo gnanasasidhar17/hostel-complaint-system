@@ -68,7 +68,7 @@ All four views decompose the exact same 15 work packages (`1.1` through `6.3`), 
 | WBS ID | Work Package | Description | Deliverable | Owner | Est. Hours | Acceptance Criterion |
 | :---: | :--- | :--- | :--- | :--- | :---: | :--- |
 | `1.1` | Student login & room binding | Authenticate students via VIT reg. no. and link profile to `rooms.csv` block/room | Auth API & login screen | Backend Dev | 24h | Valid student resolves correct block and room; invalid ID rejected |
-| `1.2` | Complaint form & photo upload | Lodge complaint with trade category, priority, description, and optional image | Complaint intake form & endpoint | Frontend Dev | 32h | Ticket persists with status `Open` and valid room reference |
+| `1.2` | Complaint form & photo upload | Lodge complaint with trade category, priority, description, and optional image | Complaint intake form & endpoint | Frontend Dev | 24h | Ticket persists with status `Open` and valid room reference |
 | `2.1` | SLA policy deadline calculator | Compute `sla_deadline = created_at + resolve_hours` from `sla_rules.csv` | SLA calculator module | Chief Architect | 32h | All 16 category-priority rules produce exact deadline timestamps |
 | `2.2` | Trade-matched staff assignment | Route incoming tickets to available staff matching required trade | Routing service | Backend Dev | 24h | Assigned staff trade matches complaint category 100% of the time |
 | `2.3` | Auto-escalation job & audit logs | Detect overdue tickets past `sla_deadline`, flip status to `Escalated`, log to `escalation_logs.csv` | Scheduler job & audit writer | Chief Architect | 40h | Overdue tickets escalate automatically with matching log record |
@@ -99,9 +99,9 @@ Formulas: $T_e = (O + 4M + P)/6$ and $\sigma = (P - O)/6$. Start date: **17 Dece
 | `1.1` | Student login & room binding | Backend Dev | 2 | 3 | 5 | 3.2 | 0.50 | 3 | `5.1` | 6–9 | 1 |
 | `2.1` | SLA policy deadline calculator | Chief Architect | 2 | 4 | 6 | 4.0 | 0.67 | 4 | `5.1` | 6–10 | 0 (Crit) |
 | `M1` | **Iteration 1 Review Milestone** | Product Owner | 0 | 0 | 0 | 0.0 | 0.00 | 0 | `1.1`, `2.1` | 10–10 | 0 (Crit) |
-| `1.2` | Complaint form & photo upload | Frontend Dev | 3 | 4 | 7 | 4.3 | 0.67 | 4 | `M1` | 10–14 | 3 |
+| `1.2` | Complaint form & photo upload | Frontend Dev | 2 | 3 | 5 | 3.2 | 0.50 | 3 | `M1` | 10–13 | 0 (Crit) |
 | `2.2` | Trade-matched staff assignment | Backend Dev | 2 | 3 | 5 | 3.2 | 0.50 | 3 | `2.1`, `M1` | 10–13 | 0 (Crit) |
-| `3.1` | Technician queue & work updates | Frontend Dev | 2 | 4 | 6 | 4.0 | 0.67 | 4 | `2.2` | 13–17 | 0 (Crit) |
+| `3.1` | Technician queue & work updates | Frontend Dev | 2 | 4 | 6 | 4.0 | 0.67 | 4 | `1.2`, `2.2` | 13–17 | 0 (Crit) |
 | `M2` | **Iteration 2 Review Milestone** | Product Owner | 0 | 0 | 0 | 0.0 | 0.00 | 0 | `1.2`, `3.1` | 17–17 | 0 (Crit) |
 | `2.3` | Auto-escalation job & audit logs | Chief Architect | 3 | 5 | 9 | 5.3 | 1.00 | 5 | `2.2`, `M2` | 17–22 | 0 (Crit) |
 | `3.2` | Warden escalation & reassign view | Frontend Dev | 2 | 4 | 6 | 4.0 | 0.67 | 4 | `2.3` | 22–26 | 0 (Crit) |
@@ -115,10 +115,10 @@ Formulas: $T_e = (O + 4M + P)/6$ and $\sigma = (P - O)/6$. Start date: **17 Dece
 | `6.3` | UI integration & deployment | Quality Lead | 2 | 3 | 5 | 3.2 | 0.50 | 3 | `6.2` | 35–38 | 0 (Crit) |
 | `M5` | **Final Release & Exp 10 Milestone** | Product Owner | 0 | 0 | 0 | 0.0 | 0.00 | 0 | `6.3` | 38–38 | 0 (Crit) |
 
-- **Total Effort (sum of PERT work packages):** `53.2 person-days` (`51 rounded work-days`)
+- **Total Effort (sum of PERT work packages):** `52.1 person-days` (`50 rounded work-days`)
 - **Total Project Calendar Duration:** **38 working days**
-- **Critical Path:** `6.1 -> 5.1 -> 2.1 -> M1 -> 2.2 -> 3.1 -> M2 -> 2.3 -> 3.2 -> M3 -> 4.1 -> 4.2 -> M4 -> 6.2 -> 6.3 -> M5`
-- **Resource Leveling:** Frontend Developer tasks (`1.3` during days 17–20 and `3.2` during days 22–26) and Backend Developer tasks (`4.1` during days 26–28 and `4.2` during days 28–31) are sequenced without overlap so no role exceeds 100% allocation.
+- **Critical Path:** `6.1 -> 5.1 -> 2.1 -> M1 -> (1.2, 2.2) -> 3.1 -> M2 -> 2.3 -> 3.2 -> M3 -> 4.1 -> 4.2 -> M4 -> 6.2 -> 6.3 -> M5`
+- **Resource Leveling:** Frontend Developer tasks (`1.2` days 10–13, `3.1` days 13–17, `1.3` days 17–20, `3.2` days 22–26) and Backend Developer tasks (`4.1` days 26–28, `4.2` days 28–31) run without overlap so peak allocation never exceeds 100%.
 
 ---
 
