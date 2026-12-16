@@ -151,3 +151,28 @@ The Hostel Complaint and Maintenance System was decomposed into 6 deliverables a
 - [COCOMO & PERT Excel Workbook](exp2-estimation.xlsx) | [Excel Screenshot](fig_excel.png)
 - [Project Schedule XML](exp2-schedule.xml) | [Gantt Chart PDF](exp2-gantt-chart.pdf) | [Gantt Screenshot](fig_gantt.png)
 - [Network Diagram](fig_network.png) | [Resource Histogram](fig_resource_histogram.png) | [Terminal Output](fig_exp2_terminal.png)
+
+---
+
+## Viva Questions and Answers
+
+1. **State the 100% rule. Why does it matter?**  
+   The 100% rule states that the child elements of every WBS node must together cover 100% of the work defined by the parent node, with nothing omitted and nothing extra added. It prevents scope gaps, duplicate work, and hidden effort in estimates.
+
+2. **What makes a good work package?**  
+   A good work package produces a concrete, verifiable deliverable, has a single clear owner, fits roughly within 8 to 80 hours of effort, and has well-defined acceptance criteria.
+
+3. **When would a geographic WBS be more useful than a product WBS?**  
+   When a project is executed across distributed sites or time zones (such as backend in Vellore and UI in Chennai), a geographic WBS clarifies site-level budgets, local staffing, and cross-site handoffs.
+
+4. **What are the three modes of COCOMO and how do they differ?**  
+   *Organic* (small, experienced teams on familiar software), *Semi-detached* (medium teams with mixed experience and moderate constraints), and *Embedded* (tight hardware, real-time, or regulatory constraints). Each mode uses progressively higher effort and schedule constants.
+
+5. **Why does PERT weight the most likely value by 4?**  
+   PERT approximates a Beta probability distribution where the most likely duration ($M$) occurs much more frequently than the extreme optimistic ($O$) or pessimistic ($P$) bounds, so weighting $M$ by 4 keeps the expected value realistic while still accounting for skew.
+
+6. **What is the critical path, and what happens if a task on it slips?**  
+   The critical path is the longest chain of dependent tasks with zero slack (float). If any task on the critical path slips by $k$ days, the entire project finish date slips by $k$ days unless later tasks are compressed.
+
+7. **What is the difference between effort and duration?**  
+   Effort is the total work required across people (measured in person-hours or person-months), whereas duration is the calendar time elapsed from start to finish (measured in working days or months).

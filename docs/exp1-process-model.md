@@ -250,3 +250,31 @@ The characteristics of the Hostel Complaint and Maintenance System were analysed
 - **Tag:** `exp1-final`
 - **Issues / Backlog:** https://github.com/gnanasasidhar17/hostel-complaint-system/issues
 - **Team Board:** https://github.com/users/gnanasasidhar17/projects/1
+
+---
+
+## Viva Questions and Answers
+
+1. **Why is the waterfall model a poor fit for most web applications today?**  
+   Web applications evolve quickly based on user feedback, changing policies, and browser or API updates. Waterfall freezes requirements upfront and shows working software only at the end, making late changes expensive.
+
+2. **How does the V-Model link each development phase to a test level?**  
+   Every development stage on the left branch of the V pairs with a matching verification stage on the right branch: Requirements Engineering maps to Acceptance Testing, System Design to System Testing, Architecture Design to Integration Testing, and Module Design to Unit Testing.
+
+3. **What is the difference between incremental and iterative development?**  
+   Incremental development delivers the system in planned pieces, adding complete new features in each release. Iterative development refines an existing version across repeated cycles based on feedback until the design and features converge.
+
+4. **Why is risk analysis central to the spiral model?**  
+   In the spiral model, each cycle starts by identifying technical, schedule, or requirement risks and building prototypes or simulations to resolve the highest risks before committing full engineering effort.
+
+5. **When should a prototype be thrown away rather than evolved?**  
+   A throwaway prototype should be discarded when it is built hastily just to clarify UI layout or check feasibility, without proper architecture, security, or error handling—evolving such code creates long-term technical debt.
+
+6. **Name the three Scrum roles, the five events and the three artefacts.**  
+   Roles: Product Owner, Scrum Master, Developers. Events: Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective. Artefacts: Product Backlog, Sprint Backlog, Increment.
+
+7. **Which XP practices support quality, and how?**  
+   Test-Driven Development (catches defects early), Pair Programming (continuous peer review), Continuous Integration (detects integration breaks immediately), Refactoring (keeps code clean), and Coding Standards (improves readability).
+
+8. **Can a team combine two process models? Give an example.**  
+   Yes. Teams often blend models to cover weak spots—for example, using Scrum with an upfront Prototyping sprint (Sprint 0) to settle UI flows, or combining Feature-Driven Development with Kanban WIP limits for continuous delivery.
