@@ -249,4 +249,4 @@ The characteristics of the Hostel Complaint and Maintenance System were analysed
 - **Repository:** https://github.com/gnanasasidhar17/hostel-complaint-system
 - **Tag:** `exp1-final`
 - **Issues / Backlog:** https://github.com/gnanasasidhar17/hostel-complaint-system/issues
-- **Team Board:** https://github.com/users/gnanasasidhar17/projects (pending board link update)
+- **Team Board:** https://github.com/users/gnanasasidhar17/projects/1
