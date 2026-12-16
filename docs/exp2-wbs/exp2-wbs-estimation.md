@@ -139,3 +139,15 @@ The Hostel Complaint and Maintenance System was decomposed into 6 deliverables a
 - **Repository:** https://github.com/gnanasasidhar17/hostel-complaint-system
 - **Folder:** `docs/exp2-wbs/`
 - **Tag:** `exp2-final`
+
+---
+
+## Outputs and Diagrams
+
+- [Product-based WBS](wbs-product.png) ([draw.io source](wbs-product.drawio))
+- [Process-based WBS](wbs-process.png) ([draw.io source](wbs-process.drawio))
+- [Geographic-based WBS](wbs-geographic.png) ([draw.io source](wbs-geographic.drawio))
+- [Role-based WBS](wbs-role.png) ([draw.io source](wbs-role.drawio))
+- [COCOMO & PERT Excel Workbook](exp2-estimation.xlsx) | [Excel Screenshot](fig_excel.png)
+- [Project Schedule XML](exp2-schedule.xml) | [Gantt Chart PDF](exp2-gantt-chart.pdf) | [Gantt Screenshot](fig_gantt.png)
+- [Network Diagram](fig_network.png) | [Resource Histogram](fig_resource_histogram.png) | [Terminal Output](fig_exp2_terminal.png)
